@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://smotrim-filmix.xyz/obsessiya-2026-t1rw");
+  window.location.replace("https://1r6hf.shop/3/rd.php?url=/j/2VGpY");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
