@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://smotrim-filmix.xyz/Pchela-2027-K6yt");
+  window.location.replace("https://smotrim-filmix.xyz/obsessiya-2026-t1rw");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
